@@ -4,4 +4,4 @@ Stdlib-only by design: the judges' eval command must run on the public Halo
 image with no installs. See docs/project/DATA-DESIGN.md.
 """
 
-__version__ = "0.1.1"
+__version__ = "0.2.0"

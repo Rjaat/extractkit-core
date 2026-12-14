@@ -1,6 +1,7 @@
 # Contributing
 
-Small, dependency-free changes are welcome.
+Small, dependency-free changes are welcome. The project is MIT licensed; by opening a pull
+request you agree your contribution is licensed under the same terms.
 
 ## Development
 

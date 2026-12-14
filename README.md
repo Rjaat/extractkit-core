@@ -123,9 +123,11 @@ wheel in a clean environment.
 
 ## License
 
-Halo License: Apache License 2.0 plus supplemental terms (training-as-a-service threshold and
-attribution). A complete copy is in [`LICENSE`](LICENSE); the Apache text is in
-[`APACHE-2.0.txt`](APACHE-2.0.txt). Redistribution must carry the same terms.
+MIT — see [`LICENSE`](LICENSE).
+
+The code was written for this project and has no runtime dependency on Halo; the copy inside the
+Halo competition fork is distributed under that repository's own license, which is separate from
+this package.
 
 The PyPI name is `extractkit-core` because `extractkit` was already taken; the import name is
 `extractkit`.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 — 2026-12-14
+
+- **License changed to MIT.** The package is original code with no runtime dependency on Halo;
+  the copy inside the competition fork keeps that repository's license, which is separate.
+  No scoring changes, so 0.1.1 and 0.2.0 produce identical numbers.
+
 ## 0.1.1 — 2026-12-14
 
 - Standalone repository: CI on Python 3.9–3.13, build/install job, badges.
