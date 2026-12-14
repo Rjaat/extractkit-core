@@ -11,7 +11,9 @@ permissions:
 jobs:
   test:
     name: test (Python ${{ matrix.python-version }})
-    runs-on: ubuntu-latest
+    # 3.9 is not provisioned on the ubuntu-24.04 image that `ubuntu-latest` points
+    # at, so the whole matrix runs on 22.04 where 3.9 through 3.13 are available.
+    runs-on: ubuntu-22.04
     strategy:
       fail-fast: false
       matrix:
