@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "extractkit-core"
+version = "0.1.0"
+description = "Schema-driven extraction toolkit: JSON schemas, field-F1 scoring, fabrication checks, and a stdlib-only GRPO reward"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LicenseRef-Halo"
+license-files = ["LICENSE", "APACHE-2.0.txt"]
+authors = [{ name = "Rajesh Jaat", email = "rajgadhwal99@gmail.com" }]
+keywords = ["extraction", "json-schema", "evaluation", "field-f1", "reward", "llm"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Rjaat/halo"
+Source = "https://github.com/Rjaat/halo/tree/ft-gemma/extraction/extractkit"
+Issues = "https://github.com/Rjaat/halo/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+extractkit = ["py.typed"]
