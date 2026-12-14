@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "extractkit-core"
-version = "0.2.0"
+version = "0.2.1"
 description = "Schema-driven extraction toolkit: JSON schemas, field-F1 scoring, fabrication checks, and a stdlib-only GRPO reward"
 readme = "README.md"
 requires-python = ">=3.9"

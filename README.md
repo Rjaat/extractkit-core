@@ -3,7 +3,7 @@
 [![CI](https://github.com/Rjaat/extractkit-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rjaat/extractkit-core/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/extractkit-core.svg)](https://pypi.org/project/extractkit-core/)
 [![Python](https://img.shields.io/pypi/pyversions/extractkit-core.svg)](https://pypi.org/project/extractkit-core/)
-[![License: Halo](https://img.shields.io/badge/license-Halo%20License-blue)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 `pip install extractkit-core` → `import extractkit`
 
@@ -20,11 +20,11 @@ from extractkit.reward import reward
 
 ## Why this exists
 
-The package started as the evaluator for six Halo competition entries. The constraint was
-hard: the judge's rerun installs nothing, so the scorer had to be importable on the public
-training image with no third-party packages, and it had to report more than accuracy — an
-extraction that is schema-valid but invents a number should not look as good as one that
-matches the page.
+The package started as the evaluator for a set of model post-training experiments. The
+constraint was hard: the scoring command had to run on a machine where nothing could be
+installed, so the scorer had to be importable with no third-party packages — and it had to
+report more than accuracy, because an extraction that is schema-valid but invents a number
+should not look as good as one that matches the page.
 
 The result is small on purpose. The scoring path is stdlib only; the pipeline helpers
 (synthetic data, scraping, augmentation) are included for reproducibility, not required to

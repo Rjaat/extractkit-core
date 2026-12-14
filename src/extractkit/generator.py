@@ -1,7 +1,7 @@
 """Seeded, deterministic generator of (messy page text, schema family, gold JSON).
 
-This is the eval GENERATOR the judges use for fresh items: new seed -> new
-pages/templates/domains, same distribution. Gold is always recoverable from
+It produces fresh evaluation items: new seed -> new pages, templates and
+domains from the same distribution. Gold is always recoverable from
 the rendered text (values appear verbatim; numbers use separator formatting;
 enum values appear as human phrases).
 

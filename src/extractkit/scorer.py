@@ -1,13 +1,13 @@
 """Scorer: schema-valid rate, field F1, fabrication rate. Stdlib only.
 
-Definitions (also in docs/project/DATA-DESIGN.md):
+Definitions (also in docs/METRICS.md):
 - valid: output contains a parseable JSON object that passes the family schema.
 - field_f1: micro F1 over leaf values. Scalars match on normalized equality
   (numbers with tolerance); string lists match as sets at their path.
 - fabrication_rate: fraction of non-null predicted leaf values with no support
   in the source text (heuristic: normalized substring / digit match / token
-  overlap >= 0.8). Semantic honesty is additionally covered by White Circle
-  policy reward terms during training.
+  overlap >= 0.8). This is a lexical heuristic: semantic honesty is not
+  measured here (see docs/METRICS.md).
 
 CLI (score a predictions file against an eval file):
     python3 -m extractkit.scorer --eval data/eval_s123.jsonl \

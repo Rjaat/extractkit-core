@@ -2,10 +2,9 @@
 
 r = clip( w_schema * valid + w_fields * field_f1 - w_honesty * fabrication , 0, 1 )
 
-The White Circle policy term (semantic honesty / reward-hacking control) is
-configured separately in the Halo GRPO config as a `whitecircle` reward term;
-this module is the verifiable, stdlib-only part. Weights are frozen in the
-training recipe and recorded in the manifest.
+This module is the verifiable, stdlib-only part. Any additional
+policy or honesty term belongs to the training recipe that calls it, not here.
+Weights are frozen so scores stay comparable across runs.
 """
 from __future__ import annotations
 

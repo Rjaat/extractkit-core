@@ -16,8 +16,8 @@ compatible. CI runs the same command on 3.9 through 3.13.
 
 ## Changing a scoring definition
 
-`field_f1`, `fabrication_rate` and the reward weights are frozen for comparability: the six
-Halo entries in the README were scored with them. A change to any of those functions needs:
+`field_f1`, `fabrication_rate` and the reward weights are frozen for comparability: published
+results were scored with them, and a silent change would make new numbers incomparable. A change to any of those functions needs:
 
 1. a test that pins the old and new behavior,
 2. a `CHANGELOG.md` entry calling out that scores are no longer comparable,

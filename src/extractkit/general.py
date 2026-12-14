@@ -1,8 +1,9 @@
 """General-ability check: 40 items, 4 categories, programmatic scoring.
 
-Early-warning mirror of the judges' fixed general check (instruction following,
-general knowledge, math, tool use). Compare base vs tuned; a clear drop costs
-points, a large drop disqualifies. Our thresholds: warn >5pp, alarm >15pp.
+A fixed general-ability check (instruction following, general knowledge, math,
+tool use). Compare a base model with a tuned one; a regression on this set
+suggests the tuning cost general capability. Suggested thresholds: warn above
+5 percentage points, alarm above 15.
 
 CLI (score a predictions file):
     python3 -m extractkit.general --pred preds.jsonl
@@ -67,7 +68,7 @@ INSTRUCTION = [
 TOOLUSE = [
     ('Call the tool get_weather for city "Paris". Output only a JSON object with keys "tool" and "arguments".',
      lambda t: _tool_ok(t, "get_weather", {"city"})),
-    ('Call search with query "halo grpo". Output only JSON: {"tool": ..., "arguments": {...}}.',
+    ('Call search with query "gradient checkpointing". Output only JSON: {"tool": ..., "arguments": {...}}.',
      lambda t: _tool_ok(t, "search", {"query"})),
     ('Use the calculator tool to compute 12*12. Output only the JSON tool call.',
      lambda t: _tool_ok(t, "calculator", None)),

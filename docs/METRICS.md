@@ -63,8 +63,8 @@ The rate is `unsupported / total`, over all non-null leaves.
 against a page that writes "September 30, 2026" is usually counted as unsupported: the
 normalized form is not a substring, and the token overlap (`2026`, `30`) is below 0.8. On
 earnings releases this single field contributes about one fifth of a five-field object, which
-is why the competition results report fabrication around 0.19 without claiming the numbers
-are invented. The numeric fields are grounded by their digits. Conversely, a **wrong** value
+is why the reported fabrication figures on this task sit around 0.19 without meaning the
+numbers are invented. The numeric fields are grounded by their digits. Conversely, a **wrong** value
 copied from elsewhere on the page is not fabricated by this definition. This is a lexical
 heuristic, not a semantic honesty check.
 
@@ -84,8 +84,8 @@ The weights are frozen in the training recipe:
   numbers unattractive, not to adjudicate truth.
 
 Because the reward is clipped, an unparseable completion scores 0 and a perfect extraction
-with one reformatted date scores 0.98. The White Circle policy term used during training is a
-separate semantic-honesty signal and is not part of this package.
+with one reformatted date scores 0.98. A separate semantic-honesty term used during training
+is not part of this package.
 
 ## Reproduce
 
@@ -101,5 +101,4 @@ reward(completion, item)
 ```
 
 `tests/test_extractkit.py` pins the normalization, the set behavior, the ISO-date caveat and
-the reward bounds. The definitions were used unchanged for the six Halo competition entries
-listed in the README.
+the reward bounds, and `examples/earnings_release.py` shows both sides of the date caveat.

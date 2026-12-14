@@ -1,7 +1,7 @@
-"""extractkit — data/eval/reward toolkit for the ft-hf structured-extraction project.
+"""extractkit — schemas, scoring and reward for structured extraction.
 
-Stdlib-only by design: the judges' eval command must run on the public Halo
-image with no installs. See docs/project/DATA-DESIGN.md.
+Stdlib-only by design: an evaluation command must be able to score a model on a
+bare Python image with nothing installed. The definitions are in docs/METRICS.md.
 """
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
