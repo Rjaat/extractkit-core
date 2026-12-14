@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "extractkit-core"
-version = "0.1.0"
+version = "0.1.1"
 description = "Schema-driven extraction toolkit: JSON schemas, field-F1 scoring, fabrication checks, and a stdlib-only GRPO reward"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -21,13 +21,16 @@ classifiers = [
   "Programming Language :: Python :: 3 :: Only",
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
   "Topic :: Text Processing :: Linguistic",
+  "Typing :: Typed",
 ]
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/Rjaat/halo"
-Source = "https://github.com/Rjaat/halo/tree/ft-gemma/extraction/extractkit"
-Issues = "https://github.com/Rjaat/halo/issues"
+Homepage = "https://github.com/Rjaat/extractkit-core"
+Source = "https://github.com/Rjaat/extractkit-core/tree/main/src/extractkit"
+Issues = "https://github.com/Rjaat/extractkit-core/issues"
+Documentation = "https://github.com/Rjaat/extractkit-core/blob/main/docs/METRICS.md"
+Changelog = "https://github.com/Rjaat/extractkit-core/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]
